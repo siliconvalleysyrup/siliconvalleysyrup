@@ -1,4 +1,4 @@
-## Hi there 👋
+## snooping as usual i see
 
 <!--
 **siliconvalleysyrup/siliconvalleysyrup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
